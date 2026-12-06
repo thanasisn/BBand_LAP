@@ -19,7 +19,7 @@ Other journals and log exist, but are not included here.
 
 
 <!-- Created by https://github.com/ekalinin/github-markdown-toc -->
-<!-- Added by: athan, at: Wed Jul  1 10:15:42 PM EEST 2026 -->
+<!-- Added by: athan, at: Sun Dec  6 07:57:35 AM EET 2026 -->
 
 <!--te-->
 
@@ -1731,6 +1731,28 @@ Instruments windows cleaned at ~
 11:32 -- 11:34 LT
 
 08:32 -- 08:34 UTC
+
+
+
+
+
+## 2026-12-01 10:06 EET [ThanasisN]
+
+Broadband instruments window clean up at
+
+09:51 -- 09:53 LT
+
+07:51 -- 07:53 LT
+
+
+Cleaning of Davis rain collector at 
+
+09:55 -- 10:05 LT
+
+07:55 -- 08:05 LT
+
+The uncovered rain detector may have falsely register rain. 
+No rain during the cleaning
 
 
 
